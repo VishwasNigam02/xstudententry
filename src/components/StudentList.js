@@ -33,7 +33,7 @@ function StudentList({ students, onRemove }) {
               <tr key={id}>
                 <td className="student-name">{name}</td>
                 <td>{age}</td>
-                <td>{grade}</td>
+                <td>{`Class ${grade}`}</td>
                 <td>
                   <button
                     type="button"

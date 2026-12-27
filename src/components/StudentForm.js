@@ -1,7 +1,8 @@
 import { useRef, useState } from "react";
 
 const EMPTY_FORM = { name: "", age: "", grade: "" };
-const GRADES = Array.from({ length: 12 }, (_, index) => `Class ${index + 1}`);
+// Class 1 to Class 12
+const GRADES = Array.from({ length: 12 }, (_, index) => String(index + 1));
 
 function StudentForm({ onAdd }) {
   const [form, setForm] = useState(EMPTY_FORM);
@@ -66,7 +67,7 @@ function StudentForm({ onAdd }) {
             <option value="">Select grade</option>
             {GRADES.map((grade) => (
               <option key={grade} value={grade}>
-                {grade}
+                {`Class ${grade}`}
               </option>
             ))}
           </select>
